@@ -16,8 +16,8 @@ export type ProfileResult = {
 };
 
 export type LocationData = {
-  lat?: number;
-  lng?: number;
+  lat: number;
+  lng: number;
   address?: string;
 };
 
